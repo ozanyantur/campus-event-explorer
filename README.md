@@ -1,10 +1,5 @@
 # Campus Event Explorer
 
-BIM493 – Mobile Programming I | Assignment #1 | 2026-2027
-
-A Flutter mobile app for discovering campus events, saving favorites and managing your own participation. All data is fictional and stored in Dart code, so the app works fully offline.
-
-
 ## Flutter version
 
 Required: Flutter 3.47.6 (Stable channel).
